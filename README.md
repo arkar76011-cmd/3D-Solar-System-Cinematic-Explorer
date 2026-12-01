@@ -2,6 +2,9 @@
 
 An interactive **3D Solar System** web simulation built with **Three.js**, **HTML5**, **CSS3**, and **JavaScript (ES Modules)** featuring Keplerian orbital mechanics, planetary rings, moons, asteroid & Kuiper belts, a comet, and real-time camera tracking[cite: 2, 3, 4].
 
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/arkar76011-cmd/3D-Solar-System-Cinematic-Explorer)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-0284c7?style=for-the-badge&logo=googlechrome)](https://arkar76011-cmd.github.io/3D-Solar-System-Cinematic-Explorer/)
+
 ![3D Solar System Preview](https://i.ibb.co/QFhrck0K/Screenshot-2026-12-01-215429.png)
 
 ---
@@ -30,11 +33,6 @@ An interactive **3D Solar System** web simulation built with **Three.js**, **HTM
 
 Because `script.js` uses **ES Modules** (`import ... from 'three'`), run the project through a local web server rather than opening `index.html` directly via `file://`[cite: 2, 4].
 
-### Using VS Code Live Server
-1. Place `index.html`, `style.css`, and `script.js` in the same folder[cite: 2, 3, 4].
-2. Open the folder in **VS Code**.
-3. Right-click `index.html` and select **Open with Live Server**.
-
-### Using Python
 ```bash
-python -m http.server 8000
+git clone [https://github.com/arkar76011-cmd/3D-Solar-System-Cinematic-Explorer.git](https://github.com/arkar76011-cmd/3D-Solar-System-Cinematic-Explorer.git)
+cd 3D-Solar-System-Cinematic-Explorer
