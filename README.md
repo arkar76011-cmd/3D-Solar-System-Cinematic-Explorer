@@ -36,3 +36,20 @@ Because `script.js` uses **ES Modules** (`import ... from 'three'`), run the pro
 ```bash
 git clone https://github.com/arkar76011-cmd/3D-Solar-System-Cinematic-Explorer.git
 cd 3D-Solar-System-Cinematic-Explorer
+
+Using VS Code Live Server
+Open the project folder in VS Code.
+
+Right-click index.html and select Open with Live Server.
+
+```bash
+python -m http.server 8000
+
+🕹️ ControlsMouse / Touch Drag: Orbit camera around target
+Scroll / Pinch: Zoom in and out
+Click Planet / Sun / Moon: Select body and focus camera[cite: 2, 4]
+Bottom Bar: Switch simulation speed (⚡), pause/play, or toggle orbits, motion trails, labels, and bloom[cite: 2, 4]
+
+🛠️ Built WithThree.js (0.170.0) — OrbitControls, EffectComposer, RenderPass, UnrealBloomPass[cite: 4]
+HTML5 Canvas Procedural Textures & Fallback Generators[cite: 4]
+Google Fonts (Orbitron & Inter) 
