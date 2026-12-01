@@ -25,14 +25,14 @@ An interactive **3D Solar System** web simulation built with **Three.js**, **HTM
 ├── index.html   # Page structure, HUD layout, and Three.js import map
 ├── style.css    # Styling, glassmorphism panels, and responsive rules
 └── script.js    # 3D scene, textures, Kepler solver, animation loop, and UI controls
-```[cite: 2, 3, 4]
 
----
+
+
 
 ## 🚀 Getting Started
 
 Because `script.js` uses **ES Modules** (`import ... from 'three'`), run the project through a local web server rather than opening `index.html` directly via `file://`[cite: 2, 4].
 
 ```bash
-git clone [https://github.com/arkar76011-cmd/3D-Solar-System-Cinematic-Explorer.git](https://github.com/arkar76011-cmd/3D-Solar-System-Cinematic-Explorer.git)
+git clone https://github.com/arkar76011-cmd/3D-Solar-System-Cinematic-Explorer.git
 cd 3D-Solar-System-Cinematic-Explorer
