@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>3D Solar System — Cinematic Explorer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div id="scene"></div>
+
+<div id="ui">
+  <div class="top-header">
+    <h1>SOLAR SYSTEM</h1>
+    <div class="subtitle">Cinematic Keplerian Simulation</div>
+    <div class="sim-date" id="simDate">EPOCH: J2000 · DAY 0</div>
+  </div>
+
+  <div class="hint-bar">DRAG TO ORBIT · SCROLL TO ZOOM · CLICK ANY PLANET TO TRACK</div>
+
+  <div class="info-panel" id="infoPanel">
+    <div class="info-header">
+      <h2 id="pName">☀ The Sun</h2>
+      <span class="badge-type" id="pType">G2V Star</span>
+    </div>
+    <p class="info-desc" id="pDesc">
+      The gravitational anchor of our Solar System, containing 99.86% of the system's total known mass.
+    </p>
+    <div class="stats-grid" id="pStats">
+      <div class="stat-box"><span class="stat-label">Diameter</span><span class="stat-val">1,392,700 km</span></div>
+      <div class="stat-box"><span class="stat-label">Temp</span><span class="stat-val">5,500 °C</span></div>
+      <div class="stat-box"><span class="stat-label">Rotation</span><span class="stat-val">25.4 days</span></div>
+      <div class="stat-box"><span class="stat-label">Age</span><span class="stat-val">4.6B yrs</span></div>
+    </div>
+    <div class="panel-actions">
+      <button class="primary-btn" id="followBtn" onclick="toggleFollow()">🎯 Tracking: ON</button>
+      <button class="secondary-btn" onclick="resetCamera()">Overview</button>
+    </div>
+  </div>
+
+  <div class="planet-nav" id="planetNav"></div>
+
+  <div class="controls">
+    <button class="ctrl-btn" onclick="togglePlay()" id="playBtn">⏸ Pause</button>
+    <button class="ctrl-btn" onclick="changeSpeed()">⚡ <span id="speed-val">1x</span></button>
+    <button class="ctrl-btn active-toggle" onclick="toggleOrbits()" id="orbitBtn">Orbits: ON</button>
+    <button class="ctrl-btn active-toggle" onclick="toggleTrails()" id="trailBtn">Trails: ON</button>
+    <button class="ctrl-btn active-toggle" onclick="toggleLabels()" id="labelBtn">Labels: ON</button>
+    <button class="ctrl-btn active-toggle" onclick="toggleBloom()" id="bloomBtn">Bloom</button>
+  </div>
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
